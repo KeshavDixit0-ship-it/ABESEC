@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 50px;
+        }
+
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        thead {
+            background: #1d4ed8;
+            color: white;
+        }
+
+        th {
+            padding: 16px;
+            font-size: 16px;
+            text-align: left;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            font-size: 15px;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        tbody tr:hover {
+            background: #dbeafe;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 10px;
+            }
+
+            table {
+                width: 100%;
+            }
+
+            th,
+            td {
+                padding: 10px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>NAME</th>
+                <th>AGE</th>
+                <th>TEAM</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Rohit Sharma</td>
+                <td>37</td>
+                <td>Mumbai Indians</td>
+            </tr>
+            <tr>
+                <td>Virat Kohli</td>
+                <td>36</td>
+                <td>RCB</td>
+            </tr>
+            <tr>
+                <td>Shubman Gill</td>
+                <td>25</td>
+                <td>Gujarat Titans</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+
