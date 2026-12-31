@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frame & Focus | Photography</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, Helvetica, sans-serif; background: #f4f6f8; color: #172033; line-height: 1.6; }
+    header { background: #241b35; color: white; padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .logo { font-size: 1.35rem; font-weight: 800; letter-spacing: .3px; }
+    nav a { color: #fff; text-decoration: none; margin-left: 20px; font-size: .95rem; opacity: .9; }
+    nav a:hover { color: #c4a7e7; }
+    .hero { background: linear-gradient(130deg, #241b35, #263c58); color: white; padding: 82px 8%; min-height: 330px; display: flex; align-items: center; }
+    .hero-content { max-width: 760px; }
+    .eyebrow { color: #c4a7e7; text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; font-weight: bold; margin-bottom: 14px; }
+    h1 { font-size: clamp(2.3rem, 6vw, 4.5rem); line-height: 1.08; margin-bottom: 18px; }
+    .hero p { font-size: 1.1rem; color: #e3eaf3; max-width: 580px; }
+    .btn { display: inline-block; margin-top: 26px; background: #c4a7e7; color: #102033; padding: 12px 21px; border-radius: 7px; text-decoration: none; font-weight: bold; }
+    main { width: min(1080px, 88%); margin: 54px auto; }
+    .intro { display: grid; grid-template-columns: 1.2fr .8fr; gap: 25px; align-items: stretch; }
+    .panel { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 8px 28px rgba(20,35,55,.07); }
+    h2 { font-size: 1.65rem; margin-bottom: 13px; color: #241b35; }
+    .panel p { color: #596579; }
+    .highlight { background: #241b35; color: white; display: flex; flex-direction: column; justify-content: center; }
+    .highlight h2 { color: #c4a7e7; }
+    .highlight p { color: #e3eaf3; font-size: 1.05rem; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 24px; }
+    .mini { background: white; border: 1px solid #e8edf2; padding: 22px; border-radius: 12px; }
+    .mini .number { color: #c4a7e7; background: #241b35; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; font-weight: bold; margin-bottom: 14px; }
+    .mini h3 { margin-bottom: 7px; color: #241b35; }
+    .mini p { color: #687386; font-size: .94rem; }
+    .contact { margin-top: 26px; text-align: center; background: #eaf0f5; padding: 34px 20px; border-radius: 15px; }
+    .contact a { color: #241b35; font-weight: bold; }
+    footer { text-align: center; padding: 22px; background: #241b35; color: #dbe5ef; font-size: .88rem; }
+    @media (max-width: 700px) {
+      header { padding: 20px 6%; }
+      nav a { margin: 0 12px 0 0; }
+      .hero { padding: 65px 6%; }
+      main { width: 90%; margin: 35px auto; }
+      .intro, .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Frame & Focus</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#explore">Explore</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Photography</div>
+      <h1>Stories in every frame</h1>
+      <p>Photography that keeps moments alive.</p>
+      <a class="btn" href="#explore">Explore More</a>
+    </div>
+  </section>
+  <main>
+    <section class="intro" id="about">
+      <div class="panel">
+        <h2>What I Capture</h2>
+        <p>Portraits, travel scenes and everyday details with a natural style.</p>
+      </div>
+      <div class="panel highlight">
+        <h2>Services</h2>
+        <p>Portraits • Events • Products</p>
+      </div>
+    </section>
+    <section id="explore" class="cards">
+      <article class="mini"><div class="number">01</div><h3>Discover</h3><p>Explore ideas and useful information in one simple place.</p></article>
+      <article class="mini"><div class="number">02</div><h3>Learn More</h3><p>Find details, helpful features and what makes us different.</p></article>
+      <article class="mini"><div class="number">03</div><h3>Get Started</h3><p>Take the next step and connect with us whenever you are ready.</p></article>
+    </section>
+    <section class="contact" id="contact">
+      <h2>Enquire</h2>
+      <p>We would love to hear from you.</p>
+      <p><a href="mailto:photo@example.com">photo@example.com</a></p>
+    </section>
+  </main>
+  <footer>© 2026 Frame & Focus. Made with HTML &amp; CSS.</footer>
+</body>
+</html>
